@@ -1,1 +1,1 @@
-# Öğrenci Sınav Notu Hesaplama Projesi Bu Repo'da
+# Yaşa Göre Koşullu Durum Kontrolü Projesi Bu Repo'da
